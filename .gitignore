@@ -1,3 +1,24 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente e segredos
 .env
-/venv
-__pycache__
+
+# IDE
+.vscode/
+
+# Testes e cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
